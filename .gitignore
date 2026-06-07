@@ -1,0 +1,27 @@
+# Mengabaikan Virtual Environment Python
+serverapp/venv/
+serverapp/.venv/
+venv/
+.venv/
+
+# Mengabaikan Cache Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mengabaikan File Log & Rekap Excel Lokal
+*.xlsx
+*.pickle
+
+# Mengabaikan File Sampah Log Sistem
+*.log
+
+# Mengabaikan Folder Build Android Lokal (Sangat Penting!)
+absensi/.gradle/
+absensi/local.properties
+absensi/.idea/
+absensi/build/
+absensi/app/build/
+absensi/.cxx/
+*.apk
